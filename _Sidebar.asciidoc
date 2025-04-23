@@ -1,0 +1,10 @@
+.Sidebar
+I'm a sidebar<style color=red>.</style>
+
+.Threats
+And I <i>demand</i> your respect.
+
+Is this a second thing then?
+
+.Goodbye
+It's impossible to say.
